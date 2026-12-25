@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DHV 语音（安装器 + 朗读）",
+    "description": "在 DSH 回答旁加朗读按钮；未安装 DHV 时可一键下载、安装并启动 DHV 桌面端。",
+    "detail": "docs/DETAIL.md"
+  }
+}
