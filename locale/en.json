@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DHV voice (installer + read aloud)",
+    "description": "Adds a read-aloud button beside DSH answers, and can download, install and launch the DHV desktop app when it is missing.",
+    "detail": "docs/DETAIL.md"
+  }
+}
