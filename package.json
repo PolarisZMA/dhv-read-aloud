@@ -1,0 +1,53 @@
+{
+  "name": "dhv-read-aloud",
+  "version": "1.1.0",
+  "description": "DHV for DeepSeek Harness: read answers aloud with DHV, and install or launch the DHV desktop app when it is missing.",
+  "type": "module",
+  "license": "MIT",
+  "author": "PolarisZMA",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PolarisZMA/dhv-read-aloud.git"
+  },
+  "homepage": "https://github.com/PolarisZMA/dhv-read-aloud#readme",
+  "bugs": {
+    "url": "https://github.com/PolarisZMA/dhv-read-aloud/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "dhv",
+    "tts",
+    "read-aloud"
+  ],
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
