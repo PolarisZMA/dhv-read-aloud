@@ -13,7 +13,7 @@
 
 ## 安装
 
-在 DSH 的插件管理里安装本插件（或 `dsh plugin add dhv-read-aloud`），刷新页面。
+在 DSH 的插件管理里安装本插件；或在终端执行 `dsh plugin --profile web add dhv-read-aloud`，刷新页面。
 
 ## 使用
 
@@ -29,6 +29,7 @@
 - Client 部分注册在回答操作栏（`conversation.chat.assistant-actions`）。
 - 朗读走 DHV 自带的 `http://127.0.0.1:7791/speak`；运行状态通过 `http://127.0.0.1:7791/health` 判断。
 - 安装包从 `PolarisZMA/dhv` 的 Release 获取，默认安装到 `%LOCALAPPDATA%\DHV`（可用环境变量 `DHV_INSTALL_DIR` 改）。
+- 安装命令：dsh plugin --profile web add dhv-read-aloud（profile 名按你的 DSH 实际 profile 替换）。
 
 ## 配置
 
